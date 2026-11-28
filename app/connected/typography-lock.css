@@ -1,0 +1,113 @@
+
+:root{--type-amount:1.75rem;--type-title:1.375rem;--type-section:1.125rem;--type-subtitle:1rem;--type-body-emphasis:0.875rem;--type-body:0.875rem;--type-caption:0.75rem;--type-input:0.875rem;--type-compact:0.75rem;--type-calendar-detail:14px;--leading-title:1.4;--leading-body:1.5;--leading-caption:1.45;}
+body,#screen#screen,#editor#editor,#toast#toast,#app-navigation#app-navigation,#auth-interface#auth-interface,#app-sidebar#app-sidebar{font-family:Pretendard,sans-serif !important;font-size:0.875rem !important;font-weight:400 !important;line-height:1.5 !important;letter-spacing:0 !important;--text-role:body2;font-variant-numeric:tabular-nums !important;font-feature-settings:"tnum" 1 !important;}
+#screen#screen *,#editor#editor *,#toast#toast *,#app-navigation#app-navigation *,#auth-interface#auth-interface *,#app-sidebar#app-sidebar *{font-family:inherit !important;font-size:inherit !important;font-weight:inherit !important;line-height:inherit !important;letter-spacing:inherit !important;font-variant-numeric:tabular-nums !important;font-feature-settings:"tnum" 1 !important;}
+#screen#screen#screen .settlement-main>strong,
+#screen#screen#screen .billing-summary>.billing-claim,
+#screen#screen#screen .wage-balance>strong{--text-role:display;font-size:1.75rem !important;font-weight:700 !important;line-height:1.35 !important;letter-spacing:-0.015em !important;}
+#screen#screen#screen h1,
+#auth-interface#auth-interface#auth-interface h1,
+#auth-interface#auth-interface#auth-interface .email-brand strong,
+#auth-interface#auth-interface#auth-interface .login-brand h2,
+#app-sidebar#app-sidebar#app-sidebar .brand{--text-role:h1;font-size:1.375rem !important;font-weight:700 !important;line-height:1.4 !important;letter-spacing:-0.015em !important;}
+#screen#screen#screen h2,
+#editor#editor#editor .dialog-head h2,
+#auth-interface#auth-interface#auth-interface h2{--text-role:h2;font-size:1.125rem !important;font-weight:700 !important;line-height:1.4 !important;letter-spacing:-0.015em !important;}
+#auth-interface#auth-interface#auth-interface .login-brand h2{--text-role:h1;font-size:1.375rem !important;font-weight:700 !important;line-height:1.4 !important;letter-spacing:-0.015em !important;}
+#screen#screen#screen h3,
+#editor#editor#editor h3,
+#screen#screen#screen .settings-menu>button,
+#screen#screen#screen .member-site-name,
+#screen#screen#screen .pay-site-summary>strong,
+#screen#screen#screen .site-detail-name,
+#screen#screen#screen .daily-work-totals>summary,
+#screen#screen#screen .member-name-row strong,
+#editor#editor#editor .site-title-text,
+#screen#screen#screen .member-site-amount,
+#screen#screen#screen .site-balance,
+#screen#screen#screen .billing-secondary strong,
+#screen#screen#screen .settlement-details strong,
+#auth-interface#auth-interface#auth-interface h3{--text-role:h3;font-size:1rem !important;font-weight:700 !important;line-height:1.45 !important;letter-spacing:0em !important;}
+#screen#screen#screen .field>span,
+#editor#editor#editor .field>span,
+#auth-interface#auth-interface#auth-interface .field>span,
+#screen#screen#screen .work-day-heading input,
+#screen#screen#screen .work-week-strip strong{--text-role:body1;font-size:0.875rem !important;font-weight:500 !important;line-height:1.5 !important;letter-spacing:0em !important;}
+#screen#screen#screen .hint,
+#editor#editor#editor .hint,
+#screen#screen#screen small,
+#editor#editor#editor small,
+#screen#screen#screen .row-meta,
+#screen#screen#screen .site-info-line,
+#screen#screen#screen .billing-secondary span,
+#screen#screen#screen .account-profile p,
+#editor#editor#editor .settlement-intro,
+#editor#editor#editor .settlement-note,
+#editor#editor#editor .receipt-comparison .hint,
+#editor#editor#editor .day-sort-row,
+#toast#toast#toast,
+#auth-interface#auth-interface#auth-interface .hint,
+#auth-interface#auth-interface#auth-interface small,
+#auth-interface#auth-interface#auth-interface .intro,
+#auth-interface#auth-interface#auth-interface #notice,
+#auth-interface#auth-interface#auth-interface #connection-status,
+#app-sidebar#app-sidebar#app-sidebar .brand small,
+#app-sidebar#app-sidebar#app-sidebar .aside-note{--text-role:caption;font-size:0.75rem !important;font-weight:400 !important;line-height:1.45 !important;letter-spacing:0.005em !important;}
+#screen#screen#screen .person-tag,
+#editor#editor#editor .person-tag,
+#screen#screen#screen .crew-color-chips button,
+#editor#editor#editor .member-chip,
+#editor#editor#editor input,
+#editor#editor#editor select,
+#editor#editor#editor textarea{--text-role:body2;font-size:0.875rem !important;font-weight:400 !important;line-height:1.5 !important;letter-spacing:0em !important;}
+#screen#screen#screen .work-day-heading input{--text-role:body1;font-size:0.875rem !important;font-weight:500 !important;line-height:1.5 !important;letter-spacing:0em !important;}
+#screen#screen#screen button.primary,
+#editor#editor#editor button.primary,
+#editor#editor#editor button[type=submit],
+#auth-interface#auth-interface#auth-interface button.primary,
+#auth-interface#auth-interface#auth-interface button[type=submit]{--text-role:cta;font-size:1rem !important;font-weight:600 !important;line-height:1.45 !important;letter-spacing:0em !important;}
+#screen#screen#screen .badge,
+#screen#screen#screen .daily-labor .labor-chip,
+#screen#screen#screen .daily-labor button,
+#editor#editor#editor [data-assignment-count],
+#app-sidebar#app-sidebar#app-sidebar #app-navigation button,
+#app-navigation#app-navigation#app-navigation button{--text-role:micro;font-size:0.75rem !important;font-weight:500 !important;line-height:1.4 !important;letter-spacing:0.005em !important;}
+#editor#editor#editor .icon-button,
+#editor#editor#editor [data-action=remove-worker-row]{--text-role:h1;font-size:1.375rem !important;font-weight:700 !important;line-height:1.4 !important;letter-spacing:-0.015em !important;}
+#screen#screen *::before,#screen#screen *::after,#editor#editor *::before,#editor#editor *::after,#toast#toast *::before,#toast#toast *::after,#app-navigation#app-navigation *::before,#app-navigation#app-navigation *::after,#auth-interface#auth-interface *::before,#auth-interface#auth-interface *::after,#app-sidebar#app-sidebar *::before,#app-sidebar#app-sidebar *::after{font-family:inherit !important;font-size:inherit !important;font-weight:inherit !important;line-height:inherit !important;letter-spacing:inherit !important;font-variant-numeric:tabular-nums !important;}
+#screen#screen#screen select,#editor#editor#editor select,#auth-interface#auth-interface#auth-interface select{appearance:none !important;-webkit-appearance:none !important;line-height:1.5 !important;padding-right:28px !important;background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%2212%22 viewBox=%220 0 12 12%22%3E%3Cpath d=%22m3 4.5 3 3 3-3%22 fill=%22none%22 stroke=%22%2370757D%22 stroke-width=%221.5%22/%3E%3C/svg%3E") !important;background-repeat:no-repeat !important;background-position:right 10px center !important;background-size:12px 12px !important;}
+
+/* Screen title: one position and size on every tab, taken from the calendar team name
+   (22px at the 16px device root, left 10, centre 31 below the safe area). The calendar itself is unchanged. */
+.app-shell>main:has(>#screen#screen#screen#screen :is(.page-heading,.payroll-heading,.site-management-heading)){padding-top:calc(10px + env(safe-area-inset-top,0px)) !important;}
+#screen#screen#screen#screen:is(.figma-work-screen,.figma-payroll){padding-left:0 !important;padding-right:0 !important;padding-top:0 !important;}
+#screen#screen#screen#screen>:is(.page-heading,.payroll-heading,.site-management-heading){box-sizing:border-box !important;min-height:42px !important;align-items:center !important;margin-top:0 !important;padding-top:0 !important;padding-left:0 !important;}
+#screen#screen#screen#screen :is(.page-heading,.payroll-heading,.site-management-heading) h1{margin:0 !important;font-size:1.375rem !important;font-weight:700 !important;line-height:1.4 !important;letter-spacing:-0.015em !important;}
+#screen#screen#screen#screen>:is(.page-heading,.site-management-heading) [data-action=settings-back]{margin-block:-1px !important;}
+#screen#screen#screen#screen>:is(.page-heading,.payroll-heading)>div:first-child{align-self:center !important;}
+
+/* Text system for everything except the calendar. Sizes are rem so they follow the phone font setting.
+   Month/date switcher and "오늘" copy the calendar's look; the calendar itself is unchanged. */
+#screen#screen#screen#screen .work-day-heading .work-date-label,
+#screen#screen#screen#screen .payroll-month-nav .payroll-month-label span{font-size:1.4375rem !important;font-weight:700 !important;line-height:1.4 !important;color:#171717 !important;white-space:nowrap !important;}
+#screen#screen#screen#screen .work-day-heading>button,
+#screen#screen#screen#screen .payroll-month-nav>button{display:flex !important;align-items:center !important;justify-content:center !important;box-sizing:border-box !important;flex:0 0 40px !important;width:40px !important;min-width:40px !important;height:32px !important;min-height:32px !important;padding:0 !important;font-size:1.25rem !important;font-weight:400 !important;line-height:1 !important;color:#70757D !important;background:#F3F4F6 !important;border:0 !important;border-radius:14px !important;}
+#screen#screen#screen#screen .page-heading .actions [data-work-select]{box-sizing:border-box !important;min-width:max(43px,2.6875rem) !important;min-height:32px !important;padding:7px 4px !important;font-size:.75rem !important;font-weight:400 !important;line-height:1.0625rem !important;color:#171717 !important;background:#F3F4F6 !important;border:0 !important;border-radius:14px !important;}
+#screen#screen#screen#screen .figma-pay-summary>strong{font-size:1.75rem !important;font-weight:700 !important;line-height:1.35 !important;}
+/* Expand marker: one chevron everywhere (summaries that already draw their own are left alone). */
+#screen#screen#screen#screen summary:not(.pay-site-summary):not(.member-pay-title):not(.expense-entry):not([data-single-icon]),
+#editor#editor#editor#editor summary:not([data-single-icon]){list-style:none !important;}
+#screen#screen#screen#screen summary:not(.pay-site-summary):not(.member-pay-title):not(.expense-entry):not([data-single-icon])::marker,
+#editor#editor#editor#editor summary:not([data-single-icon])::marker{content:'' !important;}
+#screen#screen#screen#screen summary:not(.pay-site-summary):not(.member-pay-title):not(.expense-entry):not([data-single-icon])::after{content:'⌄' !important;display:inline-block !important;margin-left:6px !important;}
+#editor#editor#editor#editor summary:not([data-single-icon])::after{content:'⌄' !important;display:inline-block !important;margin-left:6px !important;}
+/* Large font: member chips drop to fewer columns instead of cutting names (4 columns at 100%). */
+#editor#editor#editor#editor form.schedule-editor .member-chips{grid-template-columns:repeat(auto-fill,minmax(4.75rem,1fr)) !important;}
+/* Keep the toast above the bottom tab bar, which grows with the phone font size. */
+body:has(#app-navigation) #toast#toast{bottom:calc(6rem + env(safe-area-inset-bottom,0px)) !important;}
+
+/* Optical alignment: title glyphs start at x=14, 4px inside the left line of the boxes (x=10).
+   The font leaves about 0.5px before most first letters and 1.7px before "팀"/"내". */
+#screen#screen#screen#screen>:is(.page-heading,.payroll-heading):not(.subpage-heading) h1,
+#screen#screen#screen#screen>.calendar-header .calendar-team strong{position:relative !important;left:3.5px !important;}
+#screen#screen#screen#screen.figma-work-screen>.page-heading h1{left:2.3px !important;}

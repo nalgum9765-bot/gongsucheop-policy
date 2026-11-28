@@ -1,0 +1,285 @@
+/* Shared app typography. Keep these core roles in sync with the portfolio. */
+@font-face {
+  font-family: Pretendard;
+  src: url("fonts/Pretendard-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Pretendard;
+  src: url("fonts/Pretendard-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Pretendard;
+  src: url("fonts/Pretendard-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Pretendard;
+  src: url("fonts/Pretendard-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+:root{
+  --font-app: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  --type-amount: 1.75rem;
+  --type-title: 1.375rem;
+  --type-section: 1.125rem;
+  --type-subtitle: 1rem;
+  --type-body: 0.875rem;
+  --type-caption: 0.875rem;
+  --type-input: 0.875rem;
+  /* Calendar and navigation use the same approved caption role. */
+  --type-compact: 0.875rem;
+  --type-calendar-detail: 13px;
+  --leading-title: 1.35;
+  --leading-body: 1.55;
+  --leading-caption: 1.6;
+  font-family: var(--font-app);
+}
+body{
+  font-family: var(--font-app);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  letter-spacing: -.2px;
+}
+button, input, select, textarea{
+  font-family: var(--font-app);
+}
+#screen h1,
+#screen > .page-heading h1,
+#screen > .payroll-heading h1,
+.connect-header h1,
+.role-entry h1{
+  font-size: var(--type-title) !important;
+  font-weight: 700 !important;
+  line-height: var(--leading-title) !important;
+  letter-spacing: -.5px;
+}
+#screen h2,
+#screen .panel-title h2,
+#screen .work-operations h2,
+#screen .member-pay-sites > h2,
+.connect-header h2,
+.login-brand h2,
+#dialog-title{
+  font-size: var(--type-section) !important;
+  font-weight: 700;
+  line-height: 1.4 !important;
+}
+#screen h3,
+#screen .site-head h3,
+#screen .site-name-label h3,
+#screen .work-change-list h3,
+#screen .settings-menu > button,
+#screen .member-site-name,
+#screen .pay-site-summary > strong{
+  font-size: var(--type-subtitle) !important;
+  font-weight: 700;
+  line-height: 1.4 !important;
+}
+#screen .settlement-main > strong,
+#screen .billing-summary > .billing-claim,
+#screen .wage-balance > strong{
+  font-size: var(--type-amount) !important;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -.6px;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+#screen .member-site-amount,
+#screen .site-balance,
+#screen .billing-secondary strong,
+#screen .settlement-details strong{
+  font-size: var(--type-subtitle) !important;
+  font-weight: 700;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+#screen .hint,
+#screen .row small,
+#screen .row-meta,
+#screen .site-info-line,
+#screen .site-info-line > span,
+#screen .site-info-line > strong,
+#screen .settlement-main > small,
+#screen .settlement-main > p,
+#screen .member-payment-details > summary,
+#screen .billing-details > summary,
+#screen .billing-details > p,
+#screen .member-work-detail > summary,
+#screen .member-work-detail small,
+#screen .billing-secondary span,
+#screen .site-photo-status .photo-status,
+#screen .work-board-tools > span,
+#screen .work-confirm-date,
+#screen .work-confirm-note p,
+#screen .work-confirm-note strong,
+#screen .notification-list small,
+.field > span,
+#connection-status,
+.login-brand p{
+  font-size: var(--type-caption) !important;
+  line-height: var(--leading-caption) !important;
+}
+#screen .site-info-actions a,
+#screen .site-info-actions button,
+#screen > .payroll-heading .actions button,
+#screen > .payroll-heading > button,
+#screen > .payroll-heading .wage-tools button,
+#screen .work-board-tools button,
+#screen .member-pay-footer .actions button,
+#screen .site-photo-status .photo-inline,
+#screen .crew-color-chips button,
+#screen .daily-labor button,
+#screen .daily-labor .labor-chip,
+#screen .work-confirm-footer button{
+  font-size: var(--type-caption) !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+}
+#screen .crew-color-chips button,
+#screen .daily-labor button,
+#screen .site-photo-status .photo-inline{
+  min-height: 30px !important;
+  height: auto !important;
+}
+#screen .work-week-strip span{
+  font-size: var(--type-caption);
+  line-height: 1.4;
+}
+#screen .work-week-strip strong,
+#screen .work-day-heading input{
+  font-size: var(--type-subtitle);
+  font-weight: 700;
+  line-height: 1.4;
+}
+#screen .payroll-month-label > span{
+  font-size: var(--type-section);
+  line-height: 1.4;
+  font-weight: 700;
+}
+#screen .field input:not([type=checkbox]):not([type=radio]):not([type=color]),
+#screen .field select,
+#screen .field textarea,
+#dialog-body input:not([type=checkbox]):not([type=radio]):not([type=color]),
+#dialog-body select,
+#dialog-body textarea,
+.login-input input{
+  font-size: var(--type-input) !important;
+  line-height: 1.5 !important;
+}
+nav button:not([hidden]){
+  font-size: var(--type-compact);
+  line-height: 1.4;
+}
+:root{
+  --site-label-padding-x: 3px;
+  --site-label-padding-y: 1px;
+  --calendar-indicator-gap: 1px;
+}
+nav svg.menu-icon{ stroke-width: initial; }
+.settings-menu button,
+.notification-list strong,
+.work-confirm-note,
+.work-change-list{
+  overflow-wrap: anywhere;
+}
+#editor [data-cloud-form="schedule"],
+#editor [data-cloud-form="history-schedule"],
+#editor .member-name-form{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#editor [data-cloud-form="schedule"] h3,
+#editor [data-cloud-form="schedule"] .field,
+#editor [data-cloud-form="schedule"] .dialog-actions{ margin: 0 !important; }
+#editor [data-cloud-form="schedule"] .two{ gap: 12px; }
+#editor .schedule-participants{ display: grid; gap: 8px; }
+#editor .schedule-participants .assignment-heading{ margin: 0 !important; }
+#editor .schedule-participants .hint{ margin: 0 0 2px !important; }
+#editor .member-chips{
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: flex-start !important;
+  align-items: flex-start;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#editor .member-chips .member-chip{
+  display: inline-flex !important;
+  align-items: center;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  max-width: 100%;
+  min-height: 36px !important;
+  gap: 6px !important;
+  padding: 6px 8px !important;
+  margin: 0 !important;
+  font-size: 0.875rem !important;
+  line-height: 1.25rem !important;
+  border-radius: 9px;
+}
+#editor .member-chip input[type="checkbox"]{
+  width: 18px !important;
+  height: 18px !important;
+  min-height: 18px !important;
+  flex: 0 0 18px;
+  margin: 0 !important;
+}
+#editor .member-chip > span{ min-width: 0; overflow-wrap: anywhere; }
+.photo-site-context{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 24px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--ui-line, #E7E9EC);
+}
+.photo-site-context > div{ min-width: 0; }
+.photo-site-context h3{ margin: 0 0 6px !important; overflow-wrap: anywhere; }
+.photo-site-context p{ margin: 0; color: var(--ui-muted, #70757D); font-size: 0.875rem; }
+.photo-site-context button{ flex-shrink: 0; min-height: 36px !important; padding: 7px 10px; }
+.photo-gallery-toolbar{ margin: 0 0 18px !important; gap: 12px; }
+.photo-gallery-item{ margin: 0 0 24px !important; }
+.photo-gallery-item .row{ margin-bottom: 10px; }
+.photo-gallery-item img{ display: block; width: 100%; border-radius: 12px; }
+.photo-empty{ padding: 16px 0; }
+.member-name-row{ display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ui-line, #E7E9EC); }
+.member-name-row strong{ min-width: 0; overflow-wrap: anywhere; }
+.member-name-row button{ flex-shrink: 0; min-height: 36px !important; padding: 7px 10px; }
+.site-management > [data-managed-site],
+.site-archive-list > [data-managed-site]{
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px !important;
+}
+.site-management [data-managed-site] .actions,
+.site-archive-list [data-managed-site] .actions{
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px !important;
+  margin: 0;
+}
+.site-management [data-managed-site] .actions button,
+.site-archive-list [data-managed-site] .actions button{
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  font-size: 0.75rem !important;
+}
+.site-management .site-color-button span,
+.site-archive-list .site-color-button span{
+  width: 18px !important;
+  height: 18px !important;
+}
