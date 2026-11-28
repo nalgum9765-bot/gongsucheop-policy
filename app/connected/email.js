@@ -77,6 +77,7 @@ if (standalone && !location.hash) finish('공수첩 메일 인증', '<p class="i
 if (location.hash) {
  const hash = location.hash;
  history.replaceState(null, '', location.pathname);
+ if (standalone) finish('메일 링크 확인 중', '<p class="intro">잠시만 기다려주세요.</p>');
  c.acceptEmailLink(hash).then(async type => {
   const requested = Number(localStorage.getItem('work-find-id-request'));
   const findId = params.get('purpose') === 'find-id' || (requested && Date.now() - requested < 600000);
@@ -95,6 +96,9 @@ if (location.hash) {
   } else {
    notice.textContent = '이메일 인증을 완료했어요.'; location.replace('./index.html');
   }
- }).catch(x => notice.textContent = WorkConnection.friendlyError(x));
+ }).catch(x => {
+  if (standalone) finish('링크를 열지 못했어요', '<p class="intro">링크가 만료됐거나 이미 사용됐어요. 공수첩 앱에서 다시 요청해주세요.</p>');
+  else notice.textContent = WorkConnection.friendlyError(x);
+ });
 }
 })();
