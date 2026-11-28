@@ -1,0 +1,26 @@
+:root{--text:#1b1d21;--muted:#5d636d;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#e8672c}
+@media (prefers-color-scheme:dark){:root{--text:#eceef1;--muted:#a3a9b2;--line:#30343a;--bg:#16181b;--soft:#1f2226}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header img{width:40px;height:40px;border-radius:10px}
+header a{color:inherit;text-decoration:none;font-weight:700}
+h1{font-size:1.6rem;line-height:1.35;margin:24px 0 8px}
+h2{font-size:1.15rem;margin:40px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+.meta{color:var(--muted);margin:0 0 24px}
+.meta div{margin:0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-weight:600}
+.table-wrap{overflow-x:auto}
+ul,ol{padding-left:1.3em}
+li{margin:4px 0}
+a{color:var(--accent)}
+.todo{background:#ffe9a8;color:#5a4300;padding:0 4px;border-radius:4px}
+.cards{display:grid;gap:12px;margin-top:24px}
+.cards a{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
+.cards a strong{display:block;font-size:1.05rem}
+.cards a span{color:var(--muted);font-size:.92rem}
+footer{margin-top:56px;color:var(--muted);font-size:.85rem}
