@@ -1,5 +1,5 @@
 
-:root{color-scheme:light;--ink:#252b40;--muted:#626a80;--line:#dde1ec;--bg:#f6f7fb;--white:#fff;--purple:#615094;--soft:#eeebf7;--blue:#eaf2f9;--pink:#f6edf3;--mint:#e9f3ef;--danger:#9c344f;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.6}
+:root{color-scheme:light;--ink:#252b40;--muted:#626a80;--line:#dde1ec;--bg:#f6f7fb;--white:#fff;--purple:#C84A16;--soft:#FFF2EB;--blue:#eaf2f9;--pink:#f6edf3;--mint:#e9f3ef;--danger:#9c344f;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6}
 *{box-sizing:border-box}
 body{margin:0}
 button,input,select,textarea{font:inherit}
@@ -194,7 +194,7 @@ nav button[hidden]{display:none}
 .team-note{margin-top:9px}
 .calendar-day{gap:5px;min-height:118px;padding:8px 5px}
 .calendar-day>strong{font-size:0.875rem;font-weight:500;margin-bottom:3px}
-.event-chip{display:block;background:#eeebf7;border-left:3px solid #8d7ab5;border-radius:4px;padding:3px 4px;font-size:0.75rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;width:100%;color:#473e61}
+.event-chip{display:block;background:#FFF2EB;border-left:3px solid #8d7ab5;border-radius:4px;padding:3px 4px;font-size:0.75rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;width:100%;color:#473e61}
 .event-chip.team{background:#e7f2ed;border-color:#679a84;color:#305b48}
 .day-units{font-size:0.75rem;font-weight:400;color:var(--muted);margin-top:auto;gap:5px}
 .receipt-dot{font-size:0.75rem}
@@ -334,35 +334,35 @@ nav button.active{background:#ffeda8;color:#131936}
 .calendar-day .calendar-crew{color:#616575}
 .calendar-mode button.primary{color:#131936}
 :root{--bg:#f6f7fb}
-:root{--ink:#252b40;--muted:#626a80;--line:#dde1ec;--bg:#f6f7fb;--purple:#615094;--soft:#eeebf7;--blue:#eaf2f9;--mint:#ffeda8}
-.primary{background:#615094;border-color:#615094;color:#fff}
-nav button.active{background:#eeebf7;color:#615094}
+:root{--ink:#252b40;--muted:#626a80;--line:#dde1ec;--bg:#f6f7fb;--purple:#C84A16;--soft:#FFF2EB;--blue:#eaf2f9;--mint:#ffeda8}
+.primary{background:#171717;border-color:#171717;color:#fff}
+nav button.active{background:#FFF2EB;color:#C84A16}
 .demo-banner{background:#e9e5f3;color:#423757}
-.event-chip.team{background:#eeebf7;color:#473e61;border-color:#8d7ab5}
+.event-chip.team{background:#FFF2EB;color:#473e61;border-color:#8d7ab5}
 .event-chip.team.worked-chip{background:#ffeda8;color:#403651;border-color:#d6b954}
-.calendar-day.selected{background:#fff8de;box-shadow:inset 0 0 0 2px #615094}
+.calendar-day.selected{background:#fff8de;box-shadow:inset 0 0 0 2px #C84A16}
 .day-agenda{border-top-color:#8d7ab5}
-.preview-total{background:#eeebf7;color:#252b40}
-.badge{background:#eeebf7;color:#51436e}
+.preview-total{background:#FFF2EB;color:#252b40}
+.badge{background:#FFF2EB;color:#51436e}
 .badge.gray{background:#eef0f5;color:#626a80}
 .person-tag{background:#f1f2f5;color:#353d4c}
-.stat:last-child{background:#eeebf7}
+.stat:last-child{background:#FFF2EB}
 .calendar-day .calendar-crew{color:#626a80}
-.calendar-mode button.primary{color:#615094}
+.calendar-mode button.primary{color:#C84A16}
 .money-options{border-color:#cfd5e2}
 .money-grid{grid-template-columns:1fr;max-height:250px}
 .money-grid button{text-align:left;padding:10px 14px}
 .money-controls{flex-direction:row;align-items:stretch}
 .money-controls button{font-size:1.375rem;min-width:38px;min-height:44px;border-radius:8px;padding:0 8px}
 .money-pick{font-size:0.75rem;padding:0 8px;min-width:44px}
-.member-chip input[type=checkbox]{width:20px;height:20px;min-height:20px;flex:none;accent-color:#615094}
+.member-chip input[type=checkbox]{width:20px;height:20px;min-height:20px;flex:none;accent-color:#171717}
 .work-comparison{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:8px 0;font-size:0.875rem}
 .work-comparison strong{font-size:0.875rem}
 .person-name{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .person-name small{font-size:0.75rem}
 .payment-modes{display:flex;gap:12px;margin:18px 0;flex-wrap:wrap}
 .payment-modes label{display:flex;align-items:center;gap:6px;font-size:0.875rem}
-.payment-modes input{width:18px;min-height:18px;accent-color:#615094}
+.payment-modes input{width:18px;min-height:18px;accent-color:#171717}
 #pay-unit-fields[hidden],#pay-amount-fields[hidden]{display:none}
 .settings-members{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
 .settings-members>div{display:flex;align-items:center;gap:10px;background:#f6f7fb;padding:8px 12px;border-radius:9px}
@@ -464,14 +464,14 @@ details>summary{cursor:pointer;font-weight:700}
 .setting-switch input{position:absolute;right:0;opacity:0;width:48px;height:28px;cursor:pointer}
 .switch-track{width:46px;height:26px;background:#c4c7d0;border-radius:20px;position:relative;pointer-events:none}
 .switch-track:before{content:'';position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:white;transition:transform .15s}
-.setting-switch input:checked+.switch-track{background:#615094}
+.setting-switch input:checked+.switch-track{background:#FF7A45}
 .setting-switch input:checked+.switch-track:before{transform:translateX(20px)}
-.setting-switch input:focus-visible+.switch-track{outline:2px solid #615094;outline-offset:3px}
+.setting-switch input:focus-visible+.switch-track{outline:2px solid #C84A16;outline-offset:3px}
 .payment-done{background:#FFEDA8!important;color:#252B40!important;opacity:1!important}
 .money-input input[data-unit-picker]{min-width:60px}
 [data-member-remove]{margin-left:auto;padding:0;width:30px;min-height:30px;background:transparent;color:#777;border:0;font-size:1.375rem}
 [data-payment-done]{background:#FFEDA8!important;color:#252B40!important;opacity:1!important}
-.edit-selected-date{font-weight:700;color:#615094;margin-bottom:16px}
+.edit-selected-date{font-weight:700;color:#C84A16;margin-bottom:16px}
 .temp-person .actions{justify-content:flex-start;flex-wrap:nowrap}
 .temp-person .actions button{font-size:0.75rem;padding:8px 12px}
 .edit-period{border:1px solid #e4e5ec;border-radius:10px;padding:12px;margin:0 0 18px}
@@ -712,12 +712,12 @@ button{white-space:nowrap}
 .role-heading .actions button{color:#707585;background:transparent;border-color:transparent}
 .site-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .site-head>h3{font-size:1.375rem}
-.my-work-label{flex:none;padding:4px 10px;background:#ffeda8;color:#615094;border-radius:20px;font-size:0.75rem;font-weight:600}
+.my-work-label{flex:none;padding:4px 10px;background:#ffeda8;color:#C84A16;border-radius:20px;font-size:0.75rem;font-weight:600}
 .member-day-site{background:white;border:1px solid #e4e6ed;border-radius:13px;padding:16px;margin-bottom:12px}
 .member-day-site .site-info{font-size:0.75rem;margin:12px 0;background:#f6f7fb;border-radius:9px}
 .member-day-site .planned-members{margin-top:12px}
 .member-day .dialog-actions{margin-top:16px}
-.stats{background:#eeebf7;border:0;border-radius:16px;padding:20px;gap:14px;grid-template-columns:1fr 1fr}
+.stats{background:#FFF2EB;border:0;border-radius:16px;padding:20px;gap:14px;grid-template-columns:1fr 1fr}
 .stats .stat{background:transparent;border:0;padding:0;border-radius:0}
 .stats .stat:first-child{grid-column:1/-1;padding-bottom:16px;border-bottom:1px solid #dcd5eb}
 .stats .stat:first-child strong{font-size:1.75rem}
@@ -735,7 +735,7 @@ button{white-space:nowrap}
 .team-settings .term-row .field>span{font-size:0.75rem}
 .team-settings #bulk-members-form{padding-top:16px;border-top:1px solid #eeeef2;margin-top:16px}
 .overview-totals>div{border:0}
-.overview-totals>div:first-child{background:#eeebf7}
+.overview-totals>div:first-child{background:#FFF2EB}
 .pay-site-panel{border:0;background:white;border-radius:14px}
 .pay-site-summary strong{font-size:1.375rem}
 .pay-site-content{border-top:1px solid #eeeef2;margin-top:12px}
@@ -800,7 +800,7 @@ main{padding:12px 12px 82px!important}
 .compact-title .actions{flex-shrink:0;gap:5px}
 .compact-title .actions button{min-height:32px;padding:5px 8px;background:#f6f7fb;border:0;font-size:0.75rem}
 .compact-site{padding:4px 0 22px}
-.compact-day .site-info,.member-day .site-info{background:transparent;border-radius:0;border-left:2px solid #eeebf7;padding:0 0 0 10px;margin:14px 0}
+.compact-day .site-info,.member-day .site-info{background:transparent;border-radius:0;border-left:2px solid #FFF2EB;padding:0 0 0 10px;margin:14px 0}
 .info-label{display:inline-block;min-width:28px;color:#868b98}
 .site-extra{margin-left:8px}
 .compact-labor{border-top:1px solid #e8eaf0;padding-top:18px}
@@ -897,7 +897,7 @@ button{font-weight:600}
 .team-settings+.panel .actions button{background:#f6f7fb;border:0;min-height:32px;padding:6px 10px}
 .overview-totals{background:#fff;border-radius:22px;padding:7px 8px;gap:0;margin-top:16px}
 .overview-totals>div{background:transparent!important;padding:16px!important;border-radius:0!important}
-.overview-totals>div:first-child{background:#eeebf7!important;border-radius:15px!important}
+.overview-totals>div:first-child{background:#FFF2EB!important;border-radius:15px!important}
 .overview-totals strong{font-size:1.375rem!important;letter-spacing:-.5px;margin-top:5px}
 .overview-totals small{color:#7c8291;font-size:0.75rem}
 .pay-site-panel{border:0!important;border-radius:22px!important;overflow:hidden;margin-bottom:12px!important}
@@ -910,7 +910,7 @@ button{font-weight:600}
 .person-amounts{background:transparent!important;border:0!important;padding:0!important}
 .person-name .person-rate{color:#838997;font-size:0.75rem}
 .pay-site-content .actions button{border:0;background:#f6f7fb;min-height:34px;border-radius:9px}
-.pay-site-content .actions button.primary{background:#615094;color:white}
+.pay-site-content .actions button.primary{background:#171717;color:white}
 .expenses{background:white!important;border:0!important;border-radius:22px!important;padding:20px!important;margin-top:18px}
 .expenses .expense-person{border:0!important;border-bottom:1px solid #f0f1f5!important;border-radius:0!important;background:transparent!important}
 .expense-person summary{padding:14px 0}
@@ -942,7 +942,7 @@ button{font-weight:600}
 .notification-list{padding:4px 16px!important}}
 main:has(.overview-totals)>.page-title,main:has(.overview-totals)>header{margin-bottom:8px!important;padding-bottom:0!important}
 .overview-totals{margin-top:8px!important}
-.pay-roster-detail>summary,.expense-details>summary{font-size:0.75rem;color:#615094;font-weight:600;cursor:pointer;padding:8px 0;list-style:none}
+.pay-roster-detail>summary,.expense-details>summary{font-size:0.75rem;color:#C84A16;font-weight:600;cursor:pointer;padding:8px 0;list-style:none}
 .pay-roster-detail>summary:after,.expense-details>summary:after{content:' ⌄'}
 .pay-site-content>.panel-title{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:12px;align-items:end!important}
 .pay-site-content>.panel-title>div{grid-column:1/-1}
@@ -975,7 +975,7 @@ main:has(.overview-totals) .page-heading .eyebrow:empty,main:has(.overview-total
 .member-site-amount{font-size:1rem;white-space:nowrap;letter-spacing:-.3px}
 .simple-member-pay .member-pay-totals{display:grid!important;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0!important;padding:0!important;border:0!important;font-size:0.75rem;color:#868c99}
 .simple-member-pay .member-pay-totals b{display:block;margin-top:4px;font-size:1rem;color:#292d40}
-.simple-member-pay .member-pay-totals>span:last-child b{color:#615094}
+.simple-member-pay .member-pay-totals>span:last-child b{color:#C84A16}
 .member-pay-footer{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;border-top:1px solid #f0f1f5;padding-top:12px}
 .member-work-detail{min-width:0;flex:1}
 .member-work-detail>summary{font-size:0.75rem;font-weight:600;color:#858b99;cursor:pointer;list-style:none;padding:9px 0;white-space:nowrap}
@@ -1011,12 +1011,12 @@ main:has(.overview-totals) .page-heading .eyebrow:empty,main:has(.overview-total
 .compact-settings .term-row .money-input input{font-size:0.75rem!important;padding:6px!important}
 .edit-fields textarea{min-height:58px!important;height:58px!important;resize:vertical}
 .edit-fields{margin:10px 0}
-.expenses .actions button[aria-pressed=true]{background:#eeebf7;color:#615094}
+.expenses .actions button[aria-pressed=true]{background:#FFF2EB;color:#C84A16}
 .pay-filter{display:flex;gap:6px;margin:12px 0}
 .pay-filter button{padding:7px 12px;min-height:34px;font-size:0.75rem}
 .pay-site-summary{display:flex!important;align-items:center;gap:10px}
 .pay-site-summary strong{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.site-balance{font-size:0.875rem;color:#615094;white-space:nowrap;font-weight:700}
+.site-balance{font-size:0.875rem;color:#C84A16;white-space:nowrap;font-weight:700}
 .pay-site-content:not(:has(.pay-roster-detail[open])) .pay-summary,.pay-site-content:not(:has(.pay-roster-detail[open])) .site-title{display:none!important}
 .pay-site-content:not(:has(.pay-roster-detail[open]))>.panel-title>div{display:none}
 .pay-site-content>.panel-title>button{min-width:0!important;margin-top:0!important}
@@ -1109,7 +1109,7 @@ main:has(.overview-totals) .page-heading .eyebrow:empty,main:has(.overview-total
 .wage-minimal-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 16px}
 .wage-minimal-heading h1{font-size:1.375rem}
 .wage-minimal-heading button{font-size:0.75rem;min-height:34px;padding:6px 12px}
-.wage-balance{background:#eeebf7;border-radius:20px;padding:22px;margin:14px 0 22px}
+.wage-balance{background:#FFF2EB;border-radius:20px;padding:22px;margin:14px 0 22px}
 .wage-balance>small{font-size:0.875rem;color:#706684}
 .wage-balance>strong{display:block;font-size:1.75rem;letter-spacing:-1px;margin:8px 0 0}
 .wage-balance details{margin-top:12px;font-size:0.75rem;color:#736b83}
@@ -1135,7 +1135,7 @@ main:has(.overview-totals) .page-heading .eyebrow:empty,main:has(.overview-total
 .wage-expenses{padding:0!important;overflow:hidden}
 .expense-entry{display:flex;align-items:center;gap:12px;padding:18px 16px;list-style:none}
 .expense-entry strong{flex:1;font-size:1rem}
-.expense-entry b{font-size:0.875rem;color:#615094}
+.expense-entry b{font-size:0.875rem;color:#C84A16}
 .wage-expenses>div,.wage-expenses>.expense-details{margin:12px 16px!important}
 .simple-member-pay{padding:0!important}
 .simple-member-pay>summary{padding:17px 16px;list-style:none;gap:8px}
@@ -1178,7 +1178,7 @@ main:has(.overview-totals) .page-heading .eyebrow:empty,main:has(.overview-total
 .expenses:not(.wage-expenses)>.expense-summary{order:1;margin:0 0 16px!important}
 .expenses:not(.wage-expenses)>.expense-categories{order:2;margin:0!important;padding-top:14px!important}
 .expenses:not(.wage-expenses)>.expense-records{order:3;border-top:1px solid #edeff4;padding-top:14px;margin-top:14px}
-.expense-records>summary{font-size:0.875rem;color:#615094;min-height:34px;line-height:1.5}
+.expense-records>summary{font-size:0.875rem;color:#C84A16;min-height:34px;line-height:1.5}
 .expenses .line-total{font-size:0.875rem;line-height:1.5}
 .expenses h3{font-size:1rem}
 .expense-row{min-width:0}

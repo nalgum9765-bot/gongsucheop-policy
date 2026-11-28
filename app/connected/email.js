@@ -26,7 +26,8 @@ function draw(next) {
   + `${signup || reset ? '<label class="field"><span>비밀번호 확인</span><input name="confirm" type="password" autocomplete="new-password" minlength="8" required placeholder="비밀번호 다시 입력"></label>' : ''}`
   + `${signup ? '<label class="age-check" style="display:flex;align-items:center;gap:8px;margin:4px 0 14px;font-size:15px"><input name="age14" type="checkbox" required style="width:20px;height:20px;margin:0;flex:none"><span>만 14세 이상입니다</span></label>' : ''}`
   + `<button class="primary">${reset ? '비밀번호 저장' : find ? '인증 메일 보내기' : recover ? '재설정 메일 보내기' : signup ? '가입하기' : '로그인'}</button></form>`
-  + (standalone ? '' : `<div class="links">${mode === 'login' ? '<button data-mode="signup">회원가입</button><button data-mode="recover">비밀번호 찾기</button>' : '<button data-mode="login">로그인으로 돌아가기</button>'}</div>`);
+  + (standalone || mode !== 'login' ? '' : '<div class="links"><button data-mode="signup">회원가입</button><button data-mode="recover">비밀번호 찾기</button></div>');
+ document.title = '공수첩 · ' + content.querySelector('h1').textContent;
 }
 
 // 공개 웹페이지에서 끝난 뒤에는 앱 전용 화면으로 보내지 않고 안내만 보여준다.

@@ -1,5 +1,5 @@
 
-:root{--ui-brand:#615094;--ui-brand-soft:#f1edf7;--ui-text:#292a3c;--ui-muted:#756f80;--ui-line:#e5e1eb;--ui-surface:#fff;--ui-background:#f7f7fb;--ui-danger:#ad3b4c;--ui-radius:14px;--ui-panel-radius:20px;--ui-shadow:0 8px 28px #2920390a}
+:root{--ui-brand:#C84A16;--ui-brand-soft:#FFF2EB;--ui-text:#292a3c;--ui-muted:#756f80;--ui-line:#e5e1eb;--ui-surface:#fff;--ui-background:#f7f7fb;--ui-danger:#ad3b4c;--ui-radius:14px;--ui-panel-radius:20px;--ui-shadow:0 8px 28px #2920390a}
 body{color:var(--ui-text);background:var(--ui-background);font-size:0.875rem;line-height:1.55;letter-spacing:-.2px}
 button,input,select,textarea{font:inherit}
 h1,h2,h3,p{word-break:keep-all;overflow-wrap:anywhere}
@@ -73,7 +73,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ui-brand)}
 *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 button,a,summary{-webkit-tap-highlight-color:transparent}
 .login-primary:disabled,button.primary:disabled{opacity:.6}
-.settings-menu [data-action=cloud-logout]{color:var(--ui-danger)}
+.settings-menu [data-action=cloud-logout],.settings-menu [data-action=cloud-delete-account]{color:var(--ui-danger)}
 .member-pay-footer .actions{flex-wrap:wrap}
 .member-pay-footer .actions button{flex:1;min-width:120px}
 .account-profile p{overflow-wrap:anywhere}
