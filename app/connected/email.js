@@ -24,7 +24,7 @@ function draw(next) {
   + `${reset || mode === 'login' ? '' : '<label class="field"><span>이메일</span><input name="email" type="email" autocomplete="email" required placeholder="이메일 주소"></label>'}`
   + `${recover || find ? '' : `<label class="field"><span>비밀번호</span><input name="password" type="password" autocomplete="${signup || reset ? 'new-password' : 'current-password'}" minlength="8" required placeholder="${signup || reset ? '8자 이상 입력해주세요' : '비밀번호'}"></label>`}`
   + `${signup || reset ? '<label class="field"><span>비밀번호 확인</span><input name="confirm" type="password" autocomplete="new-password" minlength="8" required placeholder="비밀번호 다시 입력"></label>' : ''}`
-  + `${signup ? '<label class="age-check" style="display:flex;align-items:center;gap:8px;margin:4px 0 14px;font-size:15px"><input name="age14" type="checkbox" required style="width:20px;height:20px;margin:0;flex:none"><span>만 14세 이상입니다</span></label>' : ''}`
+  + `${signup ? '<label class="age-check" style="display:flex;align-items:center;gap:8px;margin:4px 0 14px;font-size:16px"><input name="age14" type="checkbox" required style="width:20px;height:20px;margin:0;flex:none"><span>만 14세 이상입니다</span></label>' : ''}`
   + `<button class="primary">${reset ? '비밀번호 저장' : find ? '인증 메일 보내기' : recover ? '재설정 메일 보내기' : signup ? '가입하기' : '로그인'}</button></form>`
   + (standalone || mode !== 'login' ? '' : '<div class="links"><button data-mode="signup">회원가입</button><button data-mode="recover">비밀번호 찾기</button></div>');
  document.title = '공수첩 · ' + content.querySelector('h1').textContent;

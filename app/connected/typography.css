@@ -85,9 +85,7 @@ button, input, select, textarea{
   font-weight: 700;
   line-height: 1.4 !important;
 }
-#screen .settlement-main > strong,
-#screen .billing-summary > .billing-claim,
-#screen .wage-balance > strong{
+#screen .settlement-main > strong, #screen .billing-summary > .billing-claim{
   font-size: var(--type-amount) !important;
   font-weight: 700;
   line-height: 1.35;
@@ -104,51 +102,16 @@ button, input, select, textarea{
   line-height: 1.4;
   font-variant-numeric: tabular-nums;
 }
-#screen .hint,
-#screen .row small,
-#screen .row-meta,
-#screen .site-info-line,
-#screen .site-info-line > span,
-#screen .site-info-line > strong,
-#screen .settlement-main > small,
-#screen .settlement-main > p,
-#screen .member-payment-details > summary,
-#screen .billing-details > summary,
-#screen .billing-details > p,
-#screen .member-work-detail > summary,
-#screen .member-work-detail small,
-#screen .billing-secondary span,
-#screen .site-photo-status .photo-status,
-#screen .work-board-tools > span,
-#screen .work-confirm-date,
-#screen .work-confirm-note p,
-#screen .work-confirm-note strong,
-#screen .notification-list small,
-.field > span,
-#connection-status,
-.login-brand p{
+#screen .hint, #screen .row small, #screen .row-meta, #screen .site-info-line, #screen .site-info-line > span, #screen .site-info-line > strong, #screen .settlement-main > small, #screen .settlement-main > p, #screen .member-payment-details > summary, #screen .billing-details > summary, #screen .billing-details > p, #screen .member-work-detail > summary, #screen .member-work-detail small, #screen .billing-secondary span, #screen .work-confirm-date, #screen .work-confirm-note p, #screen .work-confirm-note strong, #screen .notification-list small, .field > span, #connection-status, .login-brand p{
   font-size: var(--type-caption) !important;
   line-height: var(--leading-caption) !important;
 }
-#screen .site-info-actions a,
-#screen .site-info-actions button,
-#screen > .payroll-heading .actions button,
-#screen > .payroll-heading > button,
-#screen > .payroll-heading .wage-tools button,
-#screen .work-board-tools button,
-#screen .member-pay-footer .actions button,
-#screen .site-photo-status .photo-inline,
-#screen .crew-color-chips button,
-#screen .daily-labor button,
-#screen .daily-labor .labor-chip,
-#screen .work-confirm-footer button{
+#screen .site-info-actions a, #screen .site-info-actions button, #screen > .payroll-heading .actions button, #screen > .payroll-heading > button, #screen > .payroll-heading .wage-tools button, #screen .member-pay-footer .actions button, #screen .crew-color-chips button, #screen .daily-labor button, #screen .work-confirm-footer button{
   font-size: var(--type-caption) !important;
   font-weight: 500 !important;
   line-height: 1.4 !important;
 }
-#screen .crew-color-chips button,
-#screen .daily-labor button,
-#screen .site-photo-status .photo-inline{
+#screen .crew-color-chips button, #screen .daily-labor button{
   min-height: 30px !important;
   height: auto !important;
 }
@@ -193,9 +156,7 @@ nav svg.menu-icon{ stroke-width: initial; }
 .work-change-list{
   overflow-wrap: anywhere;
 }
-#editor [data-cloud-form="schedule"],
-#editor [data-cloud-form="history-schedule"],
-#editor .member-name-form{
+#editor [data-cloud-form="schedule"], #editor [data-cloud-form="history-schedule"]{
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -212,7 +173,7 @@ nav svg.menu-icon{ stroke-width: initial; }
   flex-wrap: wrap;
   justify-content: flex-start !important;
   align-items: flex-start;
-  gap: 6px !important;
+  gap: 8px !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -223,12 +184,12 @@ nav svg.menu-icon{ stroke-width: initial; }
   width: auto !important;
   max-width: 100%;
   min-height: 36px !important;
-  gap: 6px !important;
-  padding: 6px 8px !important;
+  gap: 8px !important;
+  padding: 8px 8px !important;
   margin: 0 !important;
   font-size: 0.875rem !important;
   line-height: 1.25rem !important;
-  border-radius: 9px;
+  border-radius: 8px;
 }
 #editor .member-chip input[type="checkbox"]{
   width: 18px !important;
@@ -244,38 +205,38 @@ nav svg.menu-icon{ stroke-width: initial; }
   justify-content: space-between;
   gap: 16px;
   margin: 0 0 24px;
-  padding: 0 0 18px;
+  padding: 0 0 20px;
   border-bottom: 1px solid var(--ui-line, #E7E9EC);
 }
 .photo-site-context > div{ min-width: 0; }
-.photo-site-context h3{ margin: 0 0 6px !important; overflow-wrap: anywhere; }
+.photo-site-context h3{ margin: 0 0 8px !important; overflow-wrap: anywhere; }
 .photo-site-context p{ margin: 0; color: var(--ui-muted, #70757D); font-size: 0.875rem; }
-.photo-site-context button{ flex-shrink: 0; min-height: 36px !important; padding: 7px 10px; }
-.photo-gallery-toolbar{ margin: 0 0 18px !important; gap: 12px; }
+.photo-site-context button{ flex-shrink: 0; min-height: 36px !important; padding: 8px 12px; }
+.photo-gallery-toolbar{ margin: 0 0 20px !important; gap: 12px; }
 .photo-gallery-item{ margin: 0 0 24px !important; }
-.photo-gallery-item .row{ margin-bottom: 10px; }
+.photo-gallery-item .row{ margin-bottom: 12px; }
 .photo-gallery-item img{ display: block; width: 100%; border-radius: 12px; }
 .photo-empty{ padding: 16px 0; }
 .member-name-row{ display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ui-line, #E7E9EC); }
 .member-name-row strong{ min-width: 0; overflow-wrap: anywhere; }
-.member-name-row button{ flex-shrink: 0; min-height: 36px !important; padding: 7px 10px; }
+.member-name-row button{ flex-shrink: 0; min-height: 36px !important; padding: 8px 12px; }
 .site-management > [data-managed-site],
 .site-archive-list > [data-managed-site]{
   display: grid !important;
   grid-template-columns: minmax(0, 1fr);
-  gap: 10px !important;
+  gap: 12px !important;
 }
 .site-management [data-managed-site] .actions,
 .site-archive-list [data-managed-site] .actions{
   justify-content: flex-end;
   flex-wrap: wrap;
-  gap: 6px !important;
+  gap: 8px !important;
   margin: 0;
 }
 .site-management [data-managed-site] .actions button,
 .site-archive-list [data-managed-site] .actions button{
   min-height: 36px !important;
-  padding: 6px 10px !important;
+  padding: 8px 12px !important;
   font-size: 0.75rem !important;
 }
 .site-management .site-color-button span,
